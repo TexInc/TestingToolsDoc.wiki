@@ -1,1 +1,1 @@
-© 2020 loyio copyright.
+© 2020 Loyio
